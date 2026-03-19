@@ -62,7 +62,7 @@ Pilot implementations to validate technical assumptions and economic hypotheses,
 
 ## Keywords
 
-Federated Learning, OMOP Common Data Model, HL7-FHIR, European Health Data Space (EHDS), Differential Privacy, Healthcare Interoperability, Digital Health Business Models, Clinical Research Networks
+`Federated Learning` `OMOP Common Data Model` `HL7-FHIR` `European Health Data Space (EHDS)` `Differential Privacy` `Healthcare Interoperability` `Digital Health Business Models` `Clinical Research Networks`
 
 ## Key References
 
